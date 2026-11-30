@@ -1,5 +1,5 @@
 resource "google_storage_bucket" "my-bucket" {
-  name                     = "terraform-demo-516315-data-7q2m9x"
+  name                     = "terraform-demo-516315-data-a8k4p2"
   location                 = "europe-west3"
   force_destroy            = false
   public_access_prevention = "enforced"
